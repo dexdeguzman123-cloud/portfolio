@@ -1,0 +1,354 @@
+html {
+    scroll-behavior: smooth;
+    color: rgb(0, 0, 0);
+}
+
+body {
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+.title {
+    margin: auto;
+    width: 65%;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+}
+
+main {
+    margin: auto;
+    width: 65%;
+}
+
+.top {
+    margin-top: 300px;
+
+}
+
+.top .text {
+    font-size: 50px;
+    margin-top: 160px;
+    color: #000;
+
+}
+
+.top .text h1 {
+    text-align: center;
+}
+
+.top .image img {
+    width: 90%;
+}
+
+.top-mid {
+    border-top: 1px solid #000000;
+    font-size: 15px;
+    margin-bottom: 100px;
+    margin-top: 50px;
+}
+
+.top-mid h2 {
+    margin-top: 100px;
+
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+.skills {
+    border-top: 1px solid #000000;
+    margin-top: 10px;
+}
+
+.skills h1 {
+    font-size: 60px;
+    margin-left: 50px;
+    color: #000;
+}
+
+.skills .skill-con {
+    margin: 50px 50px 50px 50px;
+}
+
+.skills .skill-con h2 {
+    text-align: right;
+    font-size: 50px;
+    margin-top: -20px;
+    color: #000000;
+}
+
+.skills .skill-con img {
+    width: 20%;
+    height: auto;
+}
+
+.projects {
+    border-top: 1px solid #000000;
+    margin-top: 30px;
+    color: #000;
+}
+
+.projects .title-projects h1 {
+    font-size: 60px;
+    margin-left: 50px;
+
+}
+
+.projects .project-con {
+    margin-left: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.projects .project-con img {
+    width: 90%;
+}
+
+.achievements,
+.educ,
+.cont {
+    border-top: 1px solid #000000;
+    margin-top: 30px;
+
+}
+
+.achievements h1,
+.educ h1,
+.cont h1 {
+    font-size: 60px;
+    margin-top: 10px;
+    color: #000;
+}
+
+.achievements .achievements-con,
+.educ .educ-con {
+    margin: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.achievements-img img,
+.educ-img img {
+    width: 100%;
+}
+
+img {
+    transition: transform 0.4s ease, filter 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 70px rgba(129, 129, 129, 0.8);
+    border-radius: 10px;
+}
+.cont-con{
+    margin: 50px;
+}
+.icon-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.title-cont a {
+    color: #333; /* kulay ng icon */
+    text-decoration: none;
+    transition: 0.3s;
+}
+.title-cont a i{
+    font-size: 50px;
+}
+.title-cont a:hover {
+    color: #007bff; /* kulay kapag naka-hover (pwede palitan) */
+    transform: scale(1.2);
+}
+
+footer {
+    margin-top: 300px;
+    padding: 100px;
+    text-align: center;
+    background: #ffffff;
+    border-top: 1px solid #949494;
+    color: #fff;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 24px;
+    color: #000000;
+}
+
+.footer-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    transition: 0.3s;
+    text-shadow: 0 0 5px rgb(0, 0, 0), 0 0 10px rgb(255, 255, 255);
+}
+
+.footer-links a:hover {
+    color: #414141;
+    text-shadow: 0 0 10px rgb(255, 255, 255), 0 0 20px rgb(255, 255, 255), 0 0 40px rgb(255, 255, 255);
+}
+
+
+.autoShow, .card-wrapper{
+    animation: autoShowAnimation both;
+    animation-timeline: view(70% 15%);
+}
+@keyframes autoShowAnimation {
+    from {
+        opacity: 0;
+        transform: translateY(600px) scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+    main, .title {
+        width: 85%;
+    }
+
+    .top .text {
+        font-size: 40px;
+        margin-top: 100px;
+    }
+
+    .skills h1,
+    .projects .title-projects h1,
+    .achievements h1,
+    .educ h1 {
+        font-size: 45px;
+    }
+
+    .skills .skill-con h2 {
+        font-size: 35px;
+    }
+
+    .projects .project-con {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .projects .project-con img {
+        width: 70%;
+    }
+
+    .achievements .achievements-con,
+    .educ .educ-con {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .achievements-img img,
+    .educ-img img {
+        width: 70%;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 768px) {
+    main, .title {
+        width: 90%;
+    }
+
+    .top {
+        margin-top: 150px;
+    }
+
+    .top .text {
+        font-size: 28px;
+        margin-top: 50px;
+    }
+
+    .top .image img {
+        width: 100%;
+    }
+
+    .top-mid h2 {
+        font-size: 14px;
+        margin-top: 40px;
+    }
+
+    .skills h1,
+    .projects .title-projects h1,
+    .achievements h1,
+    .educ h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .skills .skill-con {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .skills .skill-con h2 {
+        font-size: 25px;
+        margin-top: 0;
+    }
+
+    .projects .project-con img {
+        width: 100%;
+    }
+
+    .achievements-img img,
+    .educ-img img {
+        width: 100%;
+    }
+
+    footer {
+        padding: 40px 20px;
+    }
+
+    .footer-content p {
+        font-size: 16px;
+    }
+
+    .footer-links a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+}
+
+/* Extra small phones */
+@media (max-width: 480px) {
+    .top .text {
+        font-size: 22px;
+    }
+
+    .skills h1,
+    .projects .title-projects h1,
+    .achievements h1,
+    .educ h1 {
+        font-size: 28px;
+    }
+
+    .skills .skill-con h2 {
+        font-size: 20px;
+    }
+
+    .top-mid h2 {
+        font-size: 12px;
+    }
+
+    .footer-content p {
+        font-size: 14px;
+    }
+}
